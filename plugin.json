@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 2,
+  "name": "live-concurrency",
+  "displayName": "实时并发",
+  "publisher": "community",
+  "version": "1.5.4",
+  "description": "按匿名账号查看实时并发、容量与活跃请求时长。",
+  "license": "MIT",
+  "author": "CPR community contributors",
+  "engines": {
+    "codex-proxy-rs": ">=3.70.0, <4.0.0"
+  },
+  "main": "bin/plugin",
+  "runtime": "trustedProcess",
+  "contributes": {
+    "management": {
+      "version": 2
+    }
+  },
+  "configurationSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "secretFields": [],
+  "resources": {
+    "web/index.html": "text/html",
+    "web/app.js": "text/javascript",
+    "web/app.css": "text/css"
+  }
+}

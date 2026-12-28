@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实时并发</title><link rel="stylesheet" href="app.css"><script defer src="app.js"></script></head>
+<body><main><header><div><h1>实时并发</h1><small id="stamp">正在读取…</small></div>
+<button type="button" id="refresh">刷新</button></header>
+<div id="status" role="status"></div>
+<section id="metrics" aria-label="统计"></section>
+<div class="bar"><h2>账号占用</h2><label><input id="active" type="checkbox"> 只看占用中</label></div>
+<div class="grid"><table><thead><tr><th>账号</th><th>提供方</th><th>并发 / 容量</th><th>占用时长（秒）</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p>账号按当前列表编号，成员变化后编号可能改变。— 表示指标缺失或未获取；∞ 表示未设容量限制。时长仅列出前 12 个活跃账号的首屏数据，不包含排队请求。</p>
+</main></body></html>
